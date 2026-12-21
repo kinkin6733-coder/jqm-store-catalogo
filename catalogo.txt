@@ -2,9 +2,11 @@ Apollo Save Tool|1|v2.4.2|21.8 MB|https://store.brewology.com/dl/5906/IV0000-APO
 Itemzflow|1|v1.09|-| 
 PS4-Xplorer 2.0|1|v2.11|53.7 MB|
 RetroArch PS4|2|v1.08|-|
-Payload Guest|4|v1.00|-|
+Payload Guest|4|v0.98|33.2 MB|https://store.brewology.com/dl/5883/IV0000-AZIF00003_00-PAYLOADGUEST0000.pkg
 GoldHEN Cheats Manager|4|v1.00|-|
 PS4 Cheater|4|v1.00|-|
 Orbis Toolbox|4|v1.00|-|
 OpenJazz Homebrew|3|v1.00|-|
 Neon Drift Indie|3|v0.9.1|210.5 MB|
+FPKGi+|1|v01.07|44.9 MB|https://store.brewology.com/dl/30775/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg
+GoldHEN Plugin Manager|4|v1.1.1|7.4 MB|https://store.brewology.com/dl/6127/goldhen-plugin-manager-v1.1.1.pkg
