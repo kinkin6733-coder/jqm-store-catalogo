@@ -12,3 +12,5 @@ FPKGi+|1|v01.07|44.9 MB|https://store.brewology.com/dl/30775/IV0000-FPKP00001_00
 GoldHEN Plugin Manager|4|v1.1.1|7.4 MB|https://store.brewology.com/dl/6127/goldhen-plugin-manager-v1.1.1.pkg
 sleepless|1|v1.0|8.0 MB|https://store.brewology.com/dl/30038/sleepless-1.00.pkg
 Freedoom|3|v1.5|38.8 MB|https://store.brewology.com/dl/16509/IV0000-BGEN00041_00-FREEDOOM00000000.pkg
+Ao Oni|3|v1.0.0|72.9 MB|https://store.brewology.com/dl/15785/IV0000-AONI00001_00-AOONIPS4PORT0000.pkg
+2048|3|v1.0|33.8 MB|https://store.brewology.com/dl/16495/IV0000-SKID02048_00-GAME204800000000.pkg
