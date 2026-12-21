@@ -13,3 +13,5 @@ Freedoom|3|v1.5|38.8 MB|https://store.brewology.com/dl/16509/IV0000-BGEN00041_00
 Ao Oni|3|v1.0.0|72.9 MB|https://store.brewology.com/dl/15785/IV0000-AONI00001_00-AOONIPS4PORT0000.pkg
 2048|3|v1.0|33.8 MB|https://store.brewology.com/dl/16495/IV0000-SKID02048_00-GAME204800000000.pkg
 PodexDOOM|3|v1.0|30.0 MB|https://store.brewology.com/dl/16572/PodexDOOM.pkg
+Quake II Demo|3|v8.70|508.2 MB|https://store.brewology.com/dl/18119/IV0000-YQII00001_00-YAMAGIQUAKEII000.pkg
+Freedoom Fase 2|3|v1.5|39.5 MB|https://store.brewology.com/dl/16509/IV0000-BGEN00042_00-FREEDOOM00000000.pkg
