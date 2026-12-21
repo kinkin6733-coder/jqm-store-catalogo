@@ -1,5 +1,5 @@
 Apollo Save Tool|1|v2.4.2|21.8 MB|https://store.brewology.com/dl/5906/IV0000-APOL00004_00-APOLLO0000000PS4.pkg
-Itemzflow|1|v1.09|-| 
+Itemzflow|1|v1.09|25.9 MB|https://github.com/kinkin6733-coder/jqm-store-catalogo/releases/download/v1/Itemzflow_v1.09.pkg
 PS4-Xplorer 2.0|1|v2.11|53.7 MB|
 RetroArch PS4|2|v1.08|-|
 Payload Guest|4|v0.98|33.2 MB|https://store.brewology.com/dl/5883/IV0000-AZIF00003_00-PAYLOADGUEST0000.pkg
