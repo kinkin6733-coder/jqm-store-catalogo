@@ -10,3 +10,4 @@ OpenJazz Homebrew|3|v1.00|-|
 Neon Drift Indie|3|v0.9.1|210.5 MB|
 FPKGi+|1|v01.07|44.9 MB|https://store.brewology.com/dl/30775/IV0000-FPKP00001_00-FPKGIPLUS0000000.pkg
 GoldHEN Plugin Manager|4|v1.1.1|7.4 MB|https://store.brewology.com/dl/6127/goldhen-plugin-manager-v1.1.1.pkg
+sleepless|1|v1.0|8.0 MB|https://store.brewology.com/dl/30038/sleepless-1.00.pkg
