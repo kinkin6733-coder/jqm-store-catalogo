@@ -34,3 +34,17 @@ VCFG|4|v2.37|18.9 MB|https://store.brewology.com/dl/30787/VCFG_v2.37.pkg
 ioquake3|3|v1.8|13.1 MB|https://store.brewology.com/dl/6237/IV0000-QUAK03000_00-IOQ3PS4PORT00000.pkg
 Serious Sam RADV|3|v1.0.0|31.9 MB|https://store.brewology.com/dl/16513/IV0000-SSAM00001_00-SERIOUSSAMTFE001.pkg
 Scratch Everywhere|3|v1.3|68.4 MB|https://store.brewology.com/dl/11494/scratch-ps4.pkg
+SuperTuxKart|3|v0.11.0|1108 MB|https://github.com/shitastical/supertuxkart-ps4/releases/download/v0.11.0/SuperTuxKart-PS4-v0.11.0.pkg
+MundoCraft|3|v0.3.20-beta1|101.5 MB|https://github.com/giruai/mundocraft-ps4/releases/download/v0.3.20-beta1/MundoCraft-PS4-v0.3.20-beta1.pkg
+Relic Hunters Zero|3|v1.0.0|68.4 MB|https://github.com/MDashK/Relic-Hunters-Zero-PS4/releases/download/v1.0.0/IV0000-RHZR00001_00-RELICHUNTERSZER0-A0100-V0100.pkg
+PicoPlay|3|v1.01|6.3 MB|https://github.com/birth1mark/picoplay-ps4/releases/download/v1.01/picoplay-ps4.pkg
+World of Padman|3|v1.7.0-beta1|14.9 MB|https://github.com/chrhaeusler/worldofpadman/releases/download/v1.7.0-ports-beta1/wop-1.7.0-beta1-ps4-CUSA99517.pkg
+DevilutionX|3|v1.5.5|13.9 MB|https://github.com/diasurgical/devilutionX/releases/download/1.5.5/devilutionx-ps4.pkg
+EmuSuNi|2|v00.27|209 MB|https://github.com/arturofuentes1988/EmuSuNi/releases/download/v00.27/EmuSuNi-v00.27.pkg
+DolphinPS4|2|v04.20|197 MB|https://github.com/iHaiDeeZ/DolphinPS4/releases/download/v04.20/DolphinPS4-v04.20.pkg
+DuckStation|2|v00.05|59 MB|https://github.com/NeomaMonroy/DuckStation-PS4/releases/download/v00.05/DuckStation-v00.05.pkg
+NPS64|2|v0.77.0|38 MB|https://github.com/lTunix/NPS64/releases/download/v0.77.0/NPS64-by-lTunix-00.77.pkg
+Harissa64|2|v0.3.2|30 MB|https://github.com/kernel64/Harissa64-PS4/releases/download/v0.3.2/Harissa64-PS4-0.3.2.pkg
+Resonance|2|v01.41|53 MB|https://github.com/iHaiDeeZ/Resonance/releases/download/v01.41/Resonance-v01.41.pkg
+Flycast|2|v0.2|78 MB|https://github.com/ps4-homebrew-dev/flycast/releases/download/v0.2-7adbf3ca/IV0000-FLYH00001_00-FLYCAST000000000.pkg
+Crema|2|v03.30|97 MB|https://github.com/iHaiDeeZ/Crema/releases/download/v03.30/Crema-v03.30.pkg
