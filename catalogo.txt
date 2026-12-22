@@ -48,3 +48,33 @@ Harissa64|2|v0.3.2|30 MB|https://github.com/kernel64/Harissa64-PS4/releases/down
 Resonance|2|v01.41|53 MB|https://github.com/iHaiDeeZ/Resonance/releases/download/v01.41/Resonance-v01.41.pkg
 Flycast|2|v0.2|78 MB|https://github.com/ps4-homebrew-dev/flycast/releases/download/v0.2-7adbf3ca/IV0000-FLYH00001_00-FLYCAST000000000.pkg
 Crema|2|v03.30|97 MB|https://github.com/iHaiDeeZ/Crema/releases/download/v03.30/Crema-v03.30.pkg
+Playtube|1|v1.8.0|51.7 MB|https://github.com/LowganDev/PlaytubePS4/releases/download/1.8.0/IV0001-PLTB00000_00-PLTB000000100000.pkg
+jtplay|1|v1.00|104.6 MB|https://github.com/ps4-homebrew-dev/jtplay/releases/download/v1.00/jtplay-v1.00.pkg
+Playfin|1|v2.5.1|54.4 MB|https://github.com/LowganDev/PlayfinPS4/releases/download/2.5.1/IV0001-PLFN00000_00-PLFN000000100000.pkg
+GMCA|1|v1.5.0|59.8 MB|https://github.com/thcolin/gamepad-media-center-aggregator/releases/download/v1.5.0/IV0001-GMCA00000_00-GMCA000000003100.pkg
+OrbisCast|4|v01.05|7.8 MB|https://github.com/thedavidweng/orbiscast/releases/download/v01.05/OrbisCast-v01.05.pkg
+OrbisWeb|1|v1.10|629.9 MB|https://github.com/iHaiDeeZ/OrbisWeb/releases/download/v1.10/OrbisWeb-v01.10.pkg
+OrbisKit|1|v1.04|6.3 MB|https://github.com/hiya1985/OrbisKit/releases/download/v1.04/OrbisKit-v1.04.pkg
+PS MTP Explorer|1|v3.0|6.7 MB|https://github.com/nueex/ps-mtp-explorer/releases/download/v3.0/PS-MTP-Explorer-3.0.pkg
+PS4Hub|1|v1.29|17.8 MB|https://github.com/laroping/ps4hub/releases/download/v1.29/ps4hub.pkg
+PS4 Home Editor|1|v1.1|7.1 MB|https://github.com/francistudor/PS4-Home-Editor/releases/download/1.1/PS4_Home_Editor.pkg
+PS4 Pad Tester|1|v1.00|6.3 MB|https://github.com/CatalystMonish/ps4-pad-tester/releases/download/v1.00/IV0000-PADT00001_00-PADTESTER0000000.pkg
+OneFamily|4|v1.2.3|8.4 MB|https://github.com/ChiricoG/OneFamily/releases/download/v1.2.3/onefamily_companion.pkg
+Control4Free|4|v1.3.1|6.7 MB|https://github.com/MoHadiShibli/Control4Free/releases/download/v1.3.1/Control4Free-1.3.1.pkg
+KBM-PS4|4|v00.10|6.3 MB|https://github.com/iHaiDeeZ/KBM-PS4/releases/download/v00.10/KBM-PS4-v00.10.pkg
+NaviFreq|1|v0.7.1-beta|10.3 MB|https://github.com/TechFreq/NaviFreq/releases/download/v0.7.1-beta/03-NaviFreq-v0.7.1-BETA.pkg
+Mari0|3|v1.6|28.4 MB|https://github.com/iHaiDeeZ/mari0-ps4/releases/download/v1.6-ps4.1/IV0000-MARI00006_00-MARI000000000000.pkg
+Homebrew Mania|3|v1.71|106.9 MB|https://github.com/ryonsagain/Homebrew-Mania/releases/download/v1.71/Homebrew_Mania_v1.71.pkg
+Shattered Pixel Dungeon|3|v01.03|111.8 MB|https://github.com/iHaiDeeZ/shattered-pixel-dungeon-ps4/releases/download/v01.03/ShatteredPixelDungeon-v01.03.pkg
+UMG|3|v0.1.1|6.6 MB|https://github.com/narezy/UMG/releases/download/v0.1.1/umg-0.1.1-ps4.pkg
+OpenBOR-Orbis|3|v01.00|6.8 MB|https://github.com/PapaGeekLab/OpenBOR-Orbis/releases/download/v01.00/OpenBOR-PS4-v01.00.pkg
+Xash3D|3|v1.0.0|27.0 MB|https://github.com/Andrewst22/xash3d-ps4-port/releases/download/1.0.0V/Xash3d.pkg
+pFBNEO|2|v7.2|103.9 MB|https://github.com/Cpasjuste/pemu/releases/download/v7.2/IV0001-PFBN00001_00-PFBN000017020000.pkg
+pGBA|2|v7.2|34.3 MB|https://github.com/Cpasjuste/pemu/releases/download/v7.2/IV0001-PGBA00001_00-PGBA000017020000.pkg
+pGEN|2|v7.2|41.6 MB|https://github.com/Cpasjuste/pemu/releases/download/v7.2/IV0001-PGEN00001_00-PGEN000017020000.pkg
+pNES|2|v7.2|36.0 MB|https://github.com/Cpasjuste/pemu/releases/download/v7.2/IV0001-PNES00001_00-PNES000017020000.pkg
+pSNES|2|v7.2|36.1 MB|https://github.com/Cpasjuste/pemu/releases/download/v7.2/IV0001-PSNE00001_00-PSNE000017020000.pkg
+Caliza|2|v0.7.0|61.7 MB|https://github.com/felipebasurto/caliza/releases/download/v0.7.0/caliza-v0.7.0-ps4.pkg
+RArch-PS4|2|v1.22.2-15|20.8 MB|https://github.com/gen04177/rarch-ps4/releases/download/rarch-v1.22.2-15/IV0000-BGEN00070_00-RARCH00000000000.pkg
+RArch Cores Installer|2|v1.22.2-15|510.8 MB|https://github.com/gen04177/rarch-ps4/releases/download/rarch-v1.22.2-15/IV0000-BGEN00071_00-RARCHCOREINST000.pkg
+XeMoFX|4|v1.1|14.2 MB|https://github.com/OnlyMoisties/XeMoFX/releases/download/v1.1/XeMoFX-App.pkg
