@@ -31,3 +31,4 @@ PsyDoom|3|v0.02|23.9 MB|https://store.brewology.com/dl/16628/PsyDoom-PS4-0.02.pk
 Fallout 2 CE|3|build-20|8.1 MB|https://store.brewology.com/dl/6544/IV0001-FALL20002_00-FALL200020100000.pkg
 LOVE for PS4|3|v0.9.3|54.9 MB|https://store.brewology.com/dl/16457/love-ps4-0.9.3.pkg
 VCFG|4|v2.37|18.9 MB|https://store.brewology.com/dl/30787/VCFG_v2.37.pkg
+F1 24|3|V1.00|39,30 GB|https://stor3.mochaproxy.app/qL6I4xhnktGjFmQKrgpiv/[SPSX]-F1.24_CUSA44372_v1.00_[11.00]_OPOISSO893.pkg?token=Er1c-Wnq2oFE6L56_gSqcdzwev24c5-Q1rNTAbsoCL8&expires=1798099178
