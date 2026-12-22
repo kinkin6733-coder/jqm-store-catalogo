@@ -83,3 +83,6 @@ Aliens vs Predator|3|v0.4.0|28 MB|https://github.com/NichlasEk/AVP-PS4/releases/
 Aleph One Marathon|3|v1.12b1-ps4.6|28 MB|https://github.com/NichlasEk/AlephOne_PS4/releases/download/v1.12b1-ps4.6/AlephOne-PS4-1.12b1-runtime.pkg
 Sonic Robo Blast 2|3|v01.04|184 MB|https://github.com/iHaiDeeZ/SRB2-PS4/releases/download/v01.04/SRB2-PS4-v01.04.pkg
 SuperTux|3|v0.1|664 MB|https://github.com/ps4-homebrew-dev/supertux/releases/download/v0.1/IV0000-STUX00001_00-SUPERTUXHOMEBREW.pkg
+Sonic Time Twisted|3|v1.1.2.1|162 MB|https://github.com/MDashK/Sonic-Time-Twisted-PS4/releases/download/v1.1.2.1-ps4/IV0001-OVBD00001_00-SONICTIMETWISTED-A0100-V0112.pkg
+Sonic 2 SMS Remake|3|v2.9.2|63 MB|https://github.com/MDashK/Sonic-2-SMS-Remake-PS4/releases/download/v2.9.2-ps4/IV0000-SMSR00002_00-SONIC2SMSREMAKE0.PKG
+Sonic 1 SMS Remake|3|v1.9.2|46 MB|https://github.com/MDashK/sonic-1-sms-remake-ps4/releases/download/v1.9.2-ps4/IV0000-SMSR00001_00-SONIC1SMSREMAKE0.PKG
